@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1018166165839",
+    "project_id": "social-connect-167e6",
+    "storage_bucket": "social-connect-167e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018166165839:android:663d4f36fd54b8e5d0453a",
+        "android_client_info": {
+          "package_name": "com.maleesha.social_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ4Ly6HqCcS6pvKVdDOWaRjMe06-0RF50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
